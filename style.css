@@ -166,7 +166,7 @@ body {
 }
 
 /* Tombol Lihat Ramalan */
-.zodiac-btn {
+.btn {
     display: inline-block;
     padding: 12px 20px;
     background: linear-gradient(90deg, #7a00c6, #b100ff);
@@ -179,7 +179,7 @@ body {
     transition: 0.3s;
 }
 
-.zodiac-btn:hover {
+.btn:hover {
     transform: scale(1.05);
     box-shadow: 0 0 12px #c77dff;
 }
