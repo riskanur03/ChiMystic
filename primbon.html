@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Primbon — ChiMystic</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <video autoplay muted loop id="bgVideo">
+    <source src="bg.mp4" type="video/mp4">
+</video>
+  <!-- BRAND -->
+  <div class="brand-wrap">
+    <div class="brand">
+      <div class="chi-logo">ChiMystic</div>
+      <div class="chi-tag">The universe speaks. ChiMystic listens.</div>
+    </div>
+  </div>
+
+  <div class="container">
+    <h1 class="title">Primbon Harian</h1>
+
+    <!-- DATA INPUT -->
+    <div class="primbon-box">
+
+      <label>Masukkan Nama:</label>
+      <input type="text" id="namaP" placeholder="Isi nama kamu...">
+
+      <label>Masukkan Tanggal Lahir:</label>
+      <input type="date" id="tglLahir">
+
+      <button class="menu-btn" onclick="hitungPrimbon()">Lihat Primbon</button>
+
+      <div id="hasilPrimbon"></div>
+
+      <a href="index.html" class="menu-btn logout">⬅ Kembali</a>
+    </div>
+
+  </div>
+
+  <script src="primbon.js"></script>
+</body>
+</html>

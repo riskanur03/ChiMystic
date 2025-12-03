@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tarot — ChiMystic</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+ <video autoplay muted loop id="bgVideo">
+    <source src="bg.mp4" type="video/mp4">
+</video>
+  <!-- BRAND HEADER -->
+  <div class="brand-wrap">
+    <div class="brand">
+      <div class="chi-logo">ChiMystic</div>
+      <div class="chi-tag">The universe speaks. ChiMystic listens.</div>
+    </div>
+  </div>
+
+  <div class="container">
+    <h1 class="title">Tarot Reading</h1>
+
+    <div class="tarot-box">
+      <div class="tarot-card" id="tarotCard">
+        <div class="card-inner">
+          <div class="card-front">
+            <img src="assets/back.png" alt="back">
+          </div>
+          <div class="card-back">
+            <img id="tarotImg" src="">
+          </div>
+        </div>
+      </div>
+
+      <button class="btn" id="drawCard">Ambil Kartu</button>
+
+      <div id="meaningBox"></div>
+
+      <a href="index.html" class="btn" 
+         style="background:linear-gradient(90deg,#4b4b4b,#2f2f2f)">
+         ⬅ Kembali
+      </a>
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+  <script src="tarot.js"></script>
+
+</body>
+</html>

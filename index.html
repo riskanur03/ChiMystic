@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ChiMystic — Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <video autoplay muted loop id="bgVideo">
+    <source src="bg.mp4" type="video/mp4">
+</video>
+
+  <!-- BRAND -->
+  <div class="brand-wrap">
+    <div class="brand">
+      <div class="chi-logo">ChiMystic</div>
+      <div class="chi-tag">The universe speaks. ChiMystic listens.</div>
+    </div>
+  </div>
+
+  <div class="container">
+    <h2 style="font-family:'Cormorant Garamond',serif;text-align:center;margin-top:12px">Welcome to ChiMystic</h2>
+    <p style="text-align:center;color:rgba(255,255,255,0.85)">Halo, <span id="welcomeName" style="font-weight:700"></span></p>
+
+    <div class="menu-box">
+      <a href="zodiac.html" class="menu-btn">🔮 Ramalan Zodiak</a>
+      <a href="tarot.html" class="menu-btn">🔮 Tarot Reading</a>
+      <a href="primbon.html" class="menu-btn">📜 Primbon Harian</a>
+      <a href="primbon_jodoh.html" class="menu-btn">❤️ Primbon Jodoh</a>
+ 
+      <a href="#" onclick="logoutUser()" class="menu-btn logout">🚪 Logout</a>
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+  <script>
+    // load dashboard after auth.js loaded
+    loadDashboard();
+  </script>
+</body>
+</html>
+

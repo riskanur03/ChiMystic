@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zodiak — ChiMystic</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+   <video autoplay muted loop id="bgVideo">
+    <source src="bg.mp4" type="video/mp4">
+</video>
+  <div class="brand-wrap">
+    <div class="brand">
+      <div class="chi-logo">ChiMystic</div>
+      <div class="chi-tag">The universe speaks. ChiMystic listens.</div>
+    </div>
+  </div>
+
+  <div class="container">
+    <h1 class="title">Ramalan Zodiak Harian</h1>
+
+    <div class="zodiac-box">
+
+      <!-- SELECT -->
+      <select id="zodiacSelect" class="input-box">
+
+        <option value="aries">Aries</option>
+        <option value="taurus">Taurus</option>
+        <option value="gemini">Gemini</option>
+        <option value="cancer">Cancer</option>
+        <option value="leo">Leo</option>
+        <option value="virgo">Virgo</option>
+        <option value="libra">Libra</option>
+        <option value="scorpio">Scorpio</option>
+        <option value="sagittarius">Sagittarius</option>
+        <option value="capricorn">Capricorn</option>
+        <option value="aquarius">Aquarius</option>
+        <option value="pisces">Pisces</option>
+      </select>
+
+      <!-- BUTTON -->
+      <button class="zodiac-btn" onclick="lihatZodiak()">Lihat Ramalan</button>
+
+
+      <!-- RESULT -->
+      <div id="result"></div>
+
+      <a href="index.html" class="btn" style="background:linear-gradient(90deg,#4b4b4b,#2f2f2f)">⬅ Kembali</a>
+
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,290 @@
+/* =====================================================
+   GLOBAL BACKGROUND & BASE SETTINGS
+===================================================== */
+
+#bgVideo {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(55%) blur(1px);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    background: url('bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* Glass components */
+.container, .menu-box, .auth-box, .tarot-box {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(8px);
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    max-width: 420px;
+    margin: 30px auto;
+}
+
+/* =====================================================
+   BRAND — CHIMYSTIC
+===================================================== */
+
+.brand-wrap {
+    text-align: center;
+    padding-top: 20px;
+    margin-bottom: 10px;
+}
+
+.chi-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: #c77dff;
+    text-shadow: 0 0 12px #b100ff, 0 0 28px #7a00c6;
+}
+
+.chi-tag {
+    margin-top: -4px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: rgba(255,255,255,0.8);
+}
+
+/* =====================================================
+   DASHBOARD MENU BUTTONS
+===================================================== */
+
+.menu-box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.menu-btn {
+    display: block;
+    background: linear-gradient(90deg, #7a00c6, #b100ff);
+    padding: 12px;
+    text-align: center;
+    color: #fff;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.menu-btn:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 15px #c77dff;
+}
+
+.menu-btn.logout {
+    background: rgba(255, 80, 80, 0.45);
+}
+
+/* =====================================================
+   AUTH (LOGIN/REGISTER)
+===================================================== */
+
+.auth-box {
+    text-align: center;
+}
+
+.auth-box input {
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: rgba(255,255,255,0.2);
+    color: #fff;
+}
+
+.auth-box button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #7a00c6, #b100ff);
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-box button:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 15px #c77dff;
+}
+
+.auth-box a {
+    color: #ffb7ff;
+    text-decoration: none;
+}
+
+/* =====================================================
+   TITLES
+===================================================== */
+
+.title {
+    font-family: 'Cormorant Garamond', serif;
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 30px;
+    color: #e0c8ff;
+    text-shadow: 0 0 10px #7a00c6;
+}
+
+/* ===========================
+   ZODIAC — BUTTON + SELECT FIX
+=========================== */
+
+/* Dropdown Zodiak */
+.input-box {
+    width: 100%;
+    padding: 14px;
+    border-radius: 14px;
+    border: none;
+    background: rgba(122, 0, 198, 0.4); /* ungu transparan */
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 12px;
+    backdrop-filter: blur(4px);
+    outline: none;
+}
+
+.input-box option {
+    background: #3a0066;
+    color: #fff;
+}
+
+/* Tombol Lihat Ramalan */
+.zodiac-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background: linear-gradient(90deg, #7a00c6, #b100ff);
+    border: none;
+    border-radius: 14px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.zodiac-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 12px #c77dff;
+}
+
+/* =====================================================
+   TAROT CARD STYLE
+===================================================== */
+
+.tarot-box {
+    text-align: center;
+}
+
+.tarot-card {
+    width: 250px;      /* ukuran kartu fix */
+    height: 380px;     /* ukuran kartu fix */
+    margin: 0 auto 20px;
+    perspective: 1000px;
+}
+
+.card-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+}
+
+.card-inner.flip {
+    transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 16px;
+    backface-visibility: hidden;
+    overflow: hidden;
+}
+
+/* INI YANG MENGECILKAN GAMBAR BACK.JPG */
+.card-front img,
+.card-back img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;     /* biar pas dan tidak besar */
+    display: block;
+}
+
+.card-back {
+    transform: rotateY(180deg);
+}
+
+#meaningBox {
+    margin-top: 15px;
+    background: rgba(255,255,255,0.07);
+    padding: 15px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 500px) {
+    .chi-logo { font-size: 32px; }
+    .container, .menu-box, .auth-box, .tarot-box {
+        width: 92%;
+        padding: 20px;
+    }
+    .tarot-card {
+        width: 200px;
+        height: 310px;
+    }
+}
+
+/* ===========================
+   PRIMBON PAGE
+=========================== */
+
+.primbon-box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.primbon-box input {
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background: rgba(255,255,255,0.2);
+    color: #fff;
+}
+
+#hasilPrimbon {
+    margin-top: 10px;
+}
+
+/* Primbon Jodoh */
+.primbon-box input {
+    padding: 12px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.2);
+    border: none;
+    color: #fff;
+}
